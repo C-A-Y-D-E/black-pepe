@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+.box {
+  background-image: url("/box.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
